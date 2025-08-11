@@ -1,0 +1,8 @@
+/* here we will implement scope styling*/
+
+p{
+    font-weight: bold;
+    color:purple;
+
+}
+/* this styling is not shared and dont leak to other components */
